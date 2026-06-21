@@ -1,0 +1,13 @@
+name = "Harmony"
+author = "lia.lopes"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "4d25254dc8657d0ff55e89f32fba58556d3693cf3bcca3f6b3067bd23160b1ac"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "26.2"
